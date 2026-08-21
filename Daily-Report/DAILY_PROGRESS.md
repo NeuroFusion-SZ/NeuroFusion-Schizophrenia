@@ -1,5 +1,4 @@
 <div align="center">
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  DAILY REPORT HEADER — 2026-08-21                            -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -12,9 +11,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  STATUS BADGES  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -22,17 +19,12 @@
 <img src="https://img.shields.io/badge/Framework-PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
 <img src="https://img.shields.io/badge/GPU-Tesla%20T4-76B900?style=for-the-badge&logo=nvidia&logoColor=white" alt="Tesla T4">
 <img src="https://img.shields.io/badge/CUDA-12.8-76B900?style=for-the-badge" alt="CUDA 12.8">
-
 <br><br>
-
 <img src="https://img.shields.io/badge/Subjects-175-blue?style=for-the-badge" alt="175 Subjects">
 <img src="https://img.shields.io/badge/Slices-23,800-orange?style=for-the-badge" alt="23,800 Slices">
 <img src="https://img.shields.io/badge/Slice%20Size-224×224-purple?style=for-the-badge" alt="224x224">
-
 </div>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  PROTECTION CHECKPOINT STATUS  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -100,9 +92,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  DATA SPLIT STATISTICS  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -153,9 +143,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  WORK COMPLETED TODAY  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -209,9 +197,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  FILES CREATED / UPDATED  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -274,9 +260,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  MRI VISUALIZATIONS — LINKED FIGURES  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -288,7 +272,6 @@
         All figures were generated during the Day 1 preprocessing pipeline. 
         Click any image to view the original on Kaggle.
       </p>
-
       <!-- Row 1: Subject Overviews -->
       <h3 style="color: #7dd3fc; margin: 0 0 14px 0; font-size: 16px;">📊 Subject MRI Overviews</h3>
       <table width="100%">
@@ -296,37 +279,33 @@
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #3fb950; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🟢 Control — sub-10159</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Control MRI Overview">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Control MRI Overview">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">3-plane anatomical overview (axial, sagittal, coronal)</p>
           </td>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #f85149; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🔴 Schizophrenia — sub-50004</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">3-plane anatomical overview (axial, sagittal, coronal)</p>
           </td>
         </tr>
       </table>
-
       <br>
-
       <!-- Row 2: Slice Occupancy -->
       <h3 style="color: #7dd3fc; margin: 0 0 14px 0; font-size: 16px;">📈 Pilot Slice Occupancy</h3>
       <table width="100%">
         <tr>
           <td align="center" style="padding: 10px;">
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/03_pilot_slice_occupancy.png" width="75%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/03_pilot_slice_occupancy.png" width="75%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Distribution of valid slices across the 175-subject cohort</p>
           </td>
         </tr>
       </table>
-
       <br>
-
       <!-- Row 3: Representative Slices -->
       <h3 style="color: #7dd3fc; margin: 0 0 14px 0; font-size: 16px;">🔬 Representative Axial Slices</h3>
       <table width="100%">
@@ -334,14 +313,14 @@
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #3fb950; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🟢 Control Group</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/04_control_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Control Slices">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/04_control_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Control Slices">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Sample axial slices from control subjects (224×224)</p>
           </td>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #f85149; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🔴 Schizophrenia Group</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/05_schz_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/05_schz_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Sample axial slices from schizophrenia subjects (224×224)</p>
           </td>
@@ -350,9 +329,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  MODEL / TRAINING STATUS  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -386,9 +363,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  ERRORS & RESOLUTIONS  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -417,9 +392,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  PROTECTION CHECKPOINT  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -468,9 +441,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  NEXT STEPS  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -514,9 +485,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  FOOTER  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -536,4 +505,3 @@
     </tr>
   </table>
 </div>
-
