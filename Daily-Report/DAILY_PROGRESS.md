@@ -278,14 +278,14 @@
         <tr>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #3fb950; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🟢 Control — sub-10159</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-SZ/blob/main/results/02_control_sub-10159_mri_overview.png" target="_blank">
               <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Control MRI Overview">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">3-plane anatomical overview (axial, sagittal, coronal)</p>
           </td>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #f85149; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🔴 Schizophrenia — sub-50004</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-SZ/blob/main/results/02_schz_sub-50004_mri_overview.png" target="_blank">
               <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">3-plane anatomical overview (axial, sagittal, coronal)</p>
@@ -298,7 +298,7 @@
       <table width="100%">
         <tr>
           <td align="center" style="padding: 10px;">
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-SZ/blob/main/results/03_pilot_slice_occupancy.png" target="_blank">
               <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/03_pilot_slice_occupancy.png" width="75%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Distribution of valid slices across the 175-subject cohort</p>
@@ -312,14 +312,14 @@
         <tr>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #3fb950; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🟢 Control Group</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-SZ/blob/main/results/04_control_representative_slices.png" target="_blank">
               <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/04_control_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Control Slices">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Sample axial slices from control subjects (224×224)</p>
           </td>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #f85149; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🔴 Schizophrenia Group</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-SZ/blob/main/results/05_schz_representative_slices.png" target="_blank">
               <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-SZ/main/results/05_schz_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Sample axial slices from schizophrenia subjects (224×224)</p>
