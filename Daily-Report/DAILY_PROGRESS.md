@@ -261,7 +261,7 @@
           <td style="padding: 10px 14px; border: 1px solid #30363d; color: #3fb950; text-align: center; font-weight: 600;">✅ Populated</td>
         </tr>
         <tr style="background: #0d1117;">
-          <td style="padding: 10px 14px; border: 1px solid #30363d; color: #c9d1d9; font-family: monospace; font-size: 13px;">results/figures/</td>
+          <td style="padding: 10px 14px; border: 1px solid #30363d; color: #c9d1d9; font-family: monospace; font-size: 13px;">results/</td>
           <td style="padding: 10px 14px; border: 1px solid #30363d; color: #c9d1d9;">QC visualizations and pilot figures</td>
           <td style="padding: 10px 14px; border: 1px solid #30363d; color: #3fb950; text-align: center; font-weight: 600;">✅ Generated</td>
         </tr>
@@ -296,14 +296,14 @@
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #3fb950; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🟢 Control — sub-10159</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/figures/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Control MRI Overview">
+              <img src="results/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Control MRI Overview">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">3-plane anatomical overview (axial, sagittal, coronal)</p>
           </td>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #f85149; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🔴 Schizophrenia — sub-50004</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/figures/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
+              <img src="results/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">3-plane anatomical overview (axial, sagittal, coronal)</p>
           </td>
@@ -318,7 +318,7 @@
         <tr>
           <td align="center" style="padding: 10px;">
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/figures/03_pilot_slice_occupancy.png" width="75%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
+              <img src="results/03_pilot_slice_occupancy.png" width="75%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Distribution of valid slices across the 175-subject cohort</p>
           </td>
@@ -334,14 +334,14 @@
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #3fb950; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🟢 Control Group</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/figures/04_control_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Control Slices">
+              <img src="results/04_control_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Control Slices">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Sample axial slices from control subjects (224×224)</p>
           </td>
           <td width="50%" align="center" style="padding: 10px;">
             <p style="color: #f85149; margin: 0 0 10px 0; font-weight: 700; font-size: 15px;">🔴 Schizophrenia Group</p>
             <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" target="_blank">
-              <img src="results/figures/05_schz_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
+              <img src="results/05_schz_representative_slices.png" width="95%" style="border-radius: 10px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
             </a>
             <p style="color: #8b949e; margin: 8px 0 0 0; font-size: 11px;">Sample axial slices from schizophrenia subjects (224×224)</p>
           </td>
