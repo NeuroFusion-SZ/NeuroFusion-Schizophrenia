@@ -1,5 +1,4 @@
 <div align="center">
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  HERO BANNER  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -12,9 +11,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  BADGES  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -24,17 +21,13 @@
 <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle">
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
 <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-
 <br><br>
-
 <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy">
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas">
 <img src="https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib">
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="scikit-learn">
 <img src="https://img.shields.io/badge/NiBabel-0d1117?style=for-the-badge&logo=python&logoColor=white" alt="NiBabel">
-
 <br><br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  STATUS BADGES  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -43,11 +36,8 @@
 <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License">
 <img src="https://img.shields.io/badge/Subjects-175-blueviolet?style=flat-square" alt="Subjects">
 <img src="https://img.shields.io/badge/Slices-23,800-orange?style=flat-square" alt="Slices">
-
 </div>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  PROJECT OVERVIEW  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -65,9 +55,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  RESEARCH OBJECTIVE  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -88,9 +76,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  DATASET  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -125,9 +111,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  METHODOLOGY  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -164,9 +148,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  MRI VISUALIZATION  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -174,57 +156,52 @@
   <tr>
     <td bgcolor="#161b22" style="padding: 24px; border-radius: 12px; border: 1px solid #30363d;">
       <h2 style="color: #58a6ff; margin: 0 0 20px 0;">🖼️ MRI Visualization</h2>
-      <p style="color: #8b949e; margin: 0 0 20px 0; font-size: 13px;">Click any image to view the original high-resolution version on Kaggle.</p>
-
+      <p style="color: #8b949e; margin: 0 0 20px 0; font-size: 13px;">Click any image to view the original file on GitHub.</p>
       <!-- Row 1: Control vs Schizophrenia Overview -->
       <h3 style="color: #7dd3fc; margin: 0 0 12px 0;">📊 Subject MRI Overviews</h3>
       <table width="100%">
         <tr>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control — sub-10159</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project">
-              <img src="results/figures/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/02_control_sub-10159_mri_overview.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
             </a>
           </td>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia — sub-50004</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project">
-              <img src="results/figures/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/02_schz_sub-50004_mri_overview.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
             </a>
           </td>
         </tr>
       </table>
-
       <br>
-
       <!-- Row 2: Slice Occupancy -->
       <h3 style="color: #7dd3fc; margin: 0 0 12px 0;">📈 Pilot Slice Occupancy</h3>
       <table width="100%">
         <tr>
           <td align="center" style="padding: 8px;">
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project">
-              <img src="results/figures/03_pilot_slice_occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/03_pilot_slice_occupancy.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/03_pilot_slice_occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
             </a>
           </td>
         </tr>
       </table>
-
       <br>
-
       <!-- Row 3: Representative Slices -->
       <h3 style="color: #7dd3fc; margin: 0 0 12px 0;">🔬 Representative Slices</h3>
       <table width="100%">
         <tr>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control Group</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project">
-              <img src="results/figures/04_control_representative_slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/04_control_representative_slices.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/04_control_representative_slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
             </a>
           </td>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia Group</p>
-            <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project">
-              <img src="results/figures/05_schz_representative_slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/05_schz_representative_slices.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/05_schz_representative_slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
             </a>
           </td>
         </tr>
@@ -232,9 +209,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  INTERACTIVE VISUAL  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -249,7 +224,7 @@
       <table>
         <tr>
           <td style="padding-right: 12px;">
-            <a href="https://NeuroFusion-SZ.github.io/NeuroFusion-SZ/">
+            <a href="https://dataguy-eterniti.github.io/NeuroFusion-Schizophrenia/">
               <img src="https://img.shields.io/badge/🌐%20Live%20Demo-View%20Dashboard-0a2540?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo">
             </a>
           </td>
@@ -263,9 +238,7 @@
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  PROJECT STRUCTURE  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -273,9 +246,8 @@
   <tr>
     <td bgcolor="#161b22" style="padding: 24px; border-radius: 12px; border: 1px solid #30363d;">
       <h2 style="color: #58a6ff; margin: 0 0 16px 0;">📁 Project Structure</h2>
-
 <pre style="background: #0d1117; padding: 16px; border-radius: 8px; border: 1px solid #30363d; color: #c9d1d9; line-height: 1.6; overflow-x: auto;">
-NeuroFusion-SZ/
+NeuroFusion-Schizophrenia/
 │
 ├── <span style="color: #7dd3fc;">📄 README.md</span>                    <span style="color: #8b949e;">← You are here</span>
 ├── <span style="color: #7dd3fc;">📄 LICENSE</span>
@@ -290,13 +262,12 @@ NeuroFusion-SZ/
 │   ├── <span style="color: #c9d1d9;">models/</span>                       <span style="color: #8b949e;">← 3D-CNN architecture</span>
 │   └── <span style="color: #c9d1d9;">evaluation/</span>                   <span style="color: #8b949e;">← Metrics, Grad-CAM, plots</span>
 │
-├── <span style="color: #3fb950;">📂 results/</span>
-│   └── <span style="color: #c9d1d9;">figures/</span>                      <span style="color: #8b949e;">← Publication-ready figures</span>
-│       ├── 02_control_sub-10159_mri_overview.png
-│       ├── 02_schz_sub-50004_mri_overview.png
-│       ├── 03_pilot_slice_occupancy.png
-│       ├── 04_control_representative_slices.png
-│       └── 05_schz_representative_slices.png
+├── <span style="color: #3fb950;">📂 results/</span>                       <span style="color: #8b949e;">← Publication-ready figures</span>
+│   ├── 02_control_sub-10159_mri_overview.png
+│   ├── 02_schz_sub-50004_mri_overview.png
+│   ├── 03_pilot_slice_occupancy.png
+│   ├── 04_control_representative_slices.png
+│   └── 05_schz_representative_slices.png
 │
 ├── <span style="color: #3fb950;">📂 docs/</span>
 │   ├── <span style="color: #c9d1d9;">DAILY_PROGRESS.md</span>             <span style="color: #8b949e;">← Research log</span>
@@ -311,13 +282,10 @@ NeuroFusion-SZ/
 ├── <span style="color: #f0883e;">🌐 app.js</span>
 └── <span style="color: #f0883e;">🌐 data.json</span>
 </pre>
-
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  CURRENT RESULTS  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -356,9 +324,7 @@ NeuroFusion-SZ/
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  FUTURE WORK  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -377,9 +343,7 @@ NeuroFusion-SZ/
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  QUICK START  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -387,28 +351,21 @@ NeuroFusion-SZ/
   <tr>
     <td bgcolor="#161b22" style="padding: 24px; border-radius: 12px; border: 1px solid #30363d;">
       <h2 style="color: #58a6ff; margin: 0 0 16px 0;">🚀 Quick Start</h2>
-
 <pre style="background: #0d1117; padding: 16px; border-radius: 8px; border: 1px solid #30363d; color: #c9d1d9; line-height: 1.6; overflow-x: auto;">
 <span style="color: #8b949e;"># 1. Clone the repository</span>
-git clone https://github.com/NeuroFusion-SZ/NeuroFusion-SZ.git
-cd NeuroFusion-SZ
-
+git clone https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia.git
+cd NeuroFusion-Schizophrenia
 <span style="color: #8b949e;"># 2. Install dependencies</span>
 pip install -r requirements.txt
-
 <span style="color: #8b949e;"># 3. Launch the notebook</span>
 jupyter notebook notebooks/NeuroFusion-SZ.ipynb
-
 <span style="color: #8b949e;"># 4. View the interactive dashboard</span>
 <span style="color: #8b949e;"># Open index.html in your browser or visit the GitHub Pages link above</span>
 </pre>
-
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  CITATION  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
@@ -426,15 +383,13 @@ jupyter notebook notebooks/NeuroFusion-SZ.ipynb
   title = {NeuroFusion-SZ: Structural MRI Deep Learning Classification of Schizophrenia},
   year = {2026},
   publisher = {GitHub},
-  url = {https://github.com/NeuroFusion-SZ/NeuroFusion-SZ}
+  url = {https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia}
 }
 </pre>
     </td>
   </tr>
 </table>
-
 <br>
-
 <!-- ═══════════════════════════════════════════════════════════════ -->
 <!--  FOOTER  -->
 <!-- ═══════════════════════════════════════════════════════════════ -->
