@@ -1,0 +1,63 @@
+# ═══════════════════════════════════════════════════════════════
+# NeuroFusion-SZ — Git Ignore
+# ═══════════════════════════════════════════════════════════════
+
+# Data (NEVER commit raw MRI data)
+data/
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (large files)
+*.h5
+*.hdf5
+*.pth
+*.pt
+*.ckpt
+results/checkpoints/
+results/logs/
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Kaggle
+kaggle.json

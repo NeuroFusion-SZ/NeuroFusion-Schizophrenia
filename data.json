@@ -1,0 +1,28 @@
+{
+  "project": "NeuroFusion-SZ",
+  "version": "0.1.0-day1",
+  "last_updated": "2026-08-21",
+  "predictions": [],
+  "subjects": {
+    "total": 175,
+    "control": 87,
+    "schizophrenia": 88
+  },
+  "slices": {
+    "total": 23800,
+    "per_subject_avg": 136
+  },
+  "preprocessing": {
+    "bias_correction": "N4 (ANTs)",
+    "skull_strip": "HD-BET",
+    "resampling": "1mm isotropic",
+    "normalization": "Z-score",
+    "slice_orientation": "axial"
+  },
+  "model": {
+    "status": "not_trained",
+    "architecture": "3D-CNN (pending)",
+    "input_shape": [176, 208, 176, 1],
+    "classes": ["Control", "Schizophrenia"]
+  }
+}

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroFusion-SZ | Interactive MRI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="hero">
+            <h1>🧠 NeuroFusion-SZ</h1>
+            <p>Structural MRI Deep Learning Classification of Schizophrenia</p>
+            <div class="badges">
+                <span class="badge green">Active Research</span>
+                <span class="badge blue">Day 1</span>
+                <span class="badge purple">175 Subjects</span>
+            </div>
+        </header>
+
+        <!-- Stats Panel -->
+        <section class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-value">175</div>
+                <div class="stat-label">Total Subjects</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">23.8K</div>
+                <div class="stat-label">Axial Slices</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">~50/50</div>
+                <div class="stat-label">Class Balance</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value">1 mm</div>
+                <div class="stat-label">Isotropic Res.</div>
+            </div>
+        </section>
+
+        <!-- MRI Viewer -->
+        <section class="viewer-section">
+            <h2>🔬 MRI Slice Viewer</h2>
+            <div class="viewer-controls">
+                <button id="prev-slice" class="btn">◀ Previous</button>
+                <span id="slice-info">Slice 68 / 136</span>
+                <button id="next-slice" class="btn">Next ▶</button>
+            </div>
+            <div class="viewer-display">
+                <div class="mri-panel" id="control-panel">
+                    <h3>🟢 Control</h3>
+                    <img id="control-img" src="results/figures/04_control_representative_slices.png" alt="Control MRI">
+                </div>
+                <div class="mri-panel" id="schz-panel">
+                    <h3>🔴 Schizophrenia</h3>
+                    <img id="schz-img" src="results/figures/05_schz_representative_slices.png" alt="Schizophrenia MRI">
+                </div>
+            </div>
+        </section>
+
+        <!-- Model Predictions -->
+        <section class="predictions-section">
+            <h2>🤖 Model Predictions</h2>
+            <p class="placeholder">Model training pending. Predictions will appear here after Day 2 experiments.</p>
+            <div class="prediction-cards" id="prediction-cards">
+                <!-- Populated by app.js -->
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Built by <a href="https://github.com/elijahjunior">Elijah Junior</a> • 
+               <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-SZ">GitHub Repo</a> • 
+               <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project">Kaggle Dataset</a>
+            </p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
