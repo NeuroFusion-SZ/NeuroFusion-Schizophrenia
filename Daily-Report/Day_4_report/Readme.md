@@ -54,53 +54,23 @@
 
 ---
 
-## 📸 Results Gallery
-
-<div align="center">
-
-### 🧩 Slice Class Distribution
-
-<img src="results/figures/07_slice_class_distribution.png" width="720" />
-
-### 🧪 Dataset Split Distribution
-
-<img src="results/figures/08_dataset_split_distribution.png" width="720" />
-
-### 🧬 Split by Diagnosis
-
-<img src="results/figures/09_split_by_diagnosis.png" width="720" />
-
-### 🧠 Representative MRI Slices
-
-<img src="results/figures/10_representative_mri_slices.png" width="720" />
-
-### ⚙️ Preprocessing Pipeline
-
-<img src="results/figures/11_neurofusion_preprocessing_pipeline.png" width="720" />
-
-### 🔬 Dataset Overview
-
-<img src="results/figures/12_neurofusion_dataset_overview.png" width="720" />
+## 📸 Results Gallery — Day 4
 
 ### 🚨 The Instability Problem
 
-<img src="results/figures/13%20problem%20CNN%201.png" width="720" />
+![The Instability Problem](<results/figures/13 problem CNN 1.png>)
 
 ### 📉 Stabilization — Training vs. Validation Loss
 
-<img src="results/figures/14%20NeuroFusion-SZ%20Stabilization-%20Training%20vs%20Validation%20Loss.png" width="720" />
+![Stabilization - Training vs Validation Loss](<results/figures/14 NeuroFusion-SZ Stabilization- Training vs Validation Loss.png>)
 
 ### 📈 Validation ROC-AUC
 
-<img src="results/figures/15%20NeuroFusion-SZ%20Validation%20ROC-AUC.png" width="720" />
+![Validation ROC-AUC](<results/figures/15 NeuroFusion-SZ Validation ROC-AUC.png>)
 
 ### ⚖️ Class-Balance Behavior
 
-<img src="results/figures/16%20NeuroFusion-SZ%20Class-Balance%20Behavior.png" width="720" />
-
-</div>
-
-> ⚠️ Filename #14 above is a best guess reconstructed from a truncated view — double-check it exactly matches the file in `results/figures/` or the image will render broken on GitHub.
+![Class-Balance Behavior](<results/figures/16 NeuroFusion-SZ Class-Balance Behavior.png>)
 
 ---
 
@@ -334,6 +304,15 @@ NeuroFusion-Schizophrenia/
 ```
 
 > ⚠️ The full-resolution MRI dataset lives in Kaggle's persistent dataset storage and is **not** committed to this repository.
+
+---
+
+## 📚 Development Documentation
+
+| Record | Description |
+|---|---|
+| [Day 4 — Daily Log](docs/daily_logs/DAY_04_CNN_BASELINE_AND_DIAGNOSTICS.md) | Full engineering log: leakage QA, CNN forward-pass test, smoke tests, stabilization, diagnostics |
+| [Day 4 — Experiment Record](docs/experiments/DAY_04_CNN_STABILIZATION.md) | Condensed experiment configuration, metrics, and results |
 
 ---
 
