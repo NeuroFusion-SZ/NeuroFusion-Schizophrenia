@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2323E8&center=true&vCenter=true&width=700&lines=NeuroFusion-SZ+v2;Pipeline+Reconstruction; Day+6+%E2%80%94+Validation+%26+Prediction+Diagnostics" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2323E8&center=true&vCenter=true&width=700&lines=NeuroFusion-SZ+v2;Pipeline+Reconstruction;Day+6+%E2%80%94+Validation+%26+Prediction+Diagnostics" alt="Typing SVG" />
 
 <br>
 
