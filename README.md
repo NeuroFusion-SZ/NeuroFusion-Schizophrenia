@@ -163,14 +163,14 @@
         <tr>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Control_MRI_Overview.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Control_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Control_MRI_Overview.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Control_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
             </a>
           </td>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Schizophrenia_MRI_Overview.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Schizophrenia_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Schizophrenia_MRI_Overview.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Schizophrenia_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
             </a>
           </td>
         </tr>
@@ -181,8 +181,8 @@
       <table width="100%">
         <tr>
           <td align="center" style="padding: 8px;">
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Pilot_Slice_Occupancy.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Pilot_Slice_Occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Pilot_Slice_Occupancy.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Pilot_Slice_Occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
             </a>
           </td>
         </tr>
@@ -194,14 +194,14 @@
         <tr>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control Group</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Representative_Control_Slices.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Representative_Control_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Representative_Control_Slices.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Representative_Control_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
             </a>
           </td>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia Group</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Representative_Schizophrenia_Slices.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Representative_Schizophrenia_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
+            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Representative_Schizophrenia_Slices.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Representative_Schizophrenia_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
             </a>
           </td>
         </tr>
@@ -224,7 +224,7 @@
       <table>
         <tr>
           <td style="padding-right: 12px;">
-            <a href="https://dataguy-eterniti.github.io/NeuroFusion-Schizophrenia/">
+            <a href="https://neurofusion-sz.github.io/NeuroFusion-Schizophrenia/">
               <img src="https://img.shields.io/badge/🌐%20Live%20Demo-View%20Dashboard-0a2540?style=for-the-badge&logo=githubpages&logoColor=white" alt="Live Demo">
             </a>
           </td>
@@ -356,7 +356,7 @@ NeuroFusion-Schizophrenia/
       <h2 style="color: #58a6ff; margin: 0 0 16px 0;">🚀 Quick Start</h2>
 <pre style="background: #0d1117; padding: 16px; border-radius: 8px; border: 1px solid #30363d; color: #c9d1d9; line-height: 1.6; overflow-x: auto;">
 <span style="color: #8b949e;"># 1. Clone the repository</span>
-git clone https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia.git
+git clone https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia.git
 cd NeuroFusion-Schizophrenia
 <span style="color: #8b949e;"># 2. Install dependencies</span>
 pip install -r requirements.txt
@@ -382,11 +382,11 @@ jupyter notebook notebooks/NeuroFusion-SZ.ipynb
       <br>
 <pre style="background: #0d1117; padding: 16px; border-radius: 8px; border: 1px solid #30363d; color: #c9d1d9; line-height: 1.6; overflow-x: auto;">
 @software{neurofusion_sz_2026,
-  author = {Junior, Elijah},
+  author = {Adeniji, Elijah Adetomiwa},
   title = {NeuroFusion-SZ: Structural MRI Deep Learning Classification of Schizophrenia},
   year = {2026},
   publisher = {GitHub},
-  url = {https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia}
+  url = {https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia}
 }
 </pre>
     </td>
@@ -401,7 +401,7 @@ jupyter notebook notebooks/NeuroFusion-SZ.ipynb
     <tr>
       <td align="center" style="padding: 16px;">
         <p style="color: #8b949e; margin: 0; font-size: 12px;">
-          Built with 💙 by <a href="https://github.com/elijahjunior" style="color: #58a6ff;">Elijah Junior</a> 
+          Built with 💙 by <a href="https://github.com/elijahjunior" style="color: #58a6ff;">Adeniji Elijah Adetomiwa</a> 
           &nbsp;•&nbsp; 
           <a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" style="color: #7dd3fc;">Kaggle Dataset</a>
           &nbsp;•&nbsp; 
