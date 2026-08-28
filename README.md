@@ -157,55 +157,46 @@
     <td bgcolor="#161b22" style="padding: 24px; border-radius: 12px; border: 1px solid #30363d;">
       <h2 style="color: #58a6ff; margin: 0 0 20px 0;">🖼️ MRI Visualization</h2>
       <p style="color: #8b949e; margin: 0 0 20px 0; font-size: 13px;">Click any image to view the original file on GitHub.</p>
-      <!-- Row 1: Control vs Schizophrenia Overview -->
+      <!-- Row 1: Control Overview -->
       <h3 style="color: #7dd3fc; margin: 0 0 12px 0;">📊 Subject MRI Overviews</h3>
-      <table width="100%">
-        <tr>
-          <td width="50%" align="center" style="padding: 8px;">
-            <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control</p>
-            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Control_MRI_Overview.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Control_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
-            </a>
-          </td>
-          <td width="50%" align="center" style="padding: 8px;">
-            <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia</p>
-            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Schizophrenia_MRI_Overview.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Schizophrenia_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
-            </a>
-          </td>
-        </tr>
-      </table>
+      <p align="center">
+        <span style="color: #3fb950; font-weight: 600; display: block; margin-bottom: 8px;">🟢 Control</span>
+        <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Control_MRI_Overview.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Control_MRI_Overview.png" width="420" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
+        </a>
+      </p>
+      <br>
+      <!-- Schizophrenia Overview -->
+      <p align="center">
+        <span style="color: #f85149; font-weight: 600; display: block; margin-bottom: 8px;">🔴 Schizophrenia</span>
+        <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Schizophrenia_MRI_Overview.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Schizophrenia_MRI_Overview.png" width="420" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
+        </a>
+      </p>
       <br>
       <!-- Row 2: Slice Occupancy -->
       <h3 style="color: #7dd3fc; margin: 0 0 12px 0;">📈 Pilot Slice Occupancy</h3>
-      <table width="100%">
-        <tr>
-          <td align="center" style="padding: 8px;">
-            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Pilot_Slice_Occupancy.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Pilot_Slice_Occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
-            </a>
-          </td>
-        </tr>
-      </table>
+      <p align="center">
+        <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Pilot_Slice_Occupancy.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Pilot_Slice_Occupancy.png" width="420" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
+        </a>
+      </p>
       <br>
       <!-- Row 3: Representative Slices -->
       <h3 style="color: #7dd3fc; margin: 0 0 12px 0;">🔬 Representative Slices</h3>
-      <table width="100%">
-        <tr>
-          <td width="50%" align="center" style="padding: 8px;">
-            <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control Group</p>
-            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Representative_Control_Slices.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Representative_Control_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
-            </a>
-          </td>
-          <td width="50%" align="center" style="padding: 8px;">
-            <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia Group</p>
-            <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Representative_Schizophrenia_Slices.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Representative_Schizophrenia_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
-            </a>
-          </td>
-        </tr>
-      </table>
+      <p align="center">
+        <span style="color: #3fb950; font-weight: 600; display: block; margin-bottom: 8px;">🟢 Control Group</span>
+        <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Representative_Control_Slices.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Representative_Control_Slices.png" width="420" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
+        </a>
+      </p>
+      <br>
+      <p align="center">
+        <span style="color: #f85149; font-weight: 600; display: block; margin-bottom: 8px;">🔴 Schizophrenia Group</span>
+        <a href="https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/blob/main/Representative_Schizophrenia_Slices.png" target="_blank">
+          <img src="https://raw.githubusercontent.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia/main/Representative_Schizophrenia_Slices.png" width="420" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
+        </a>
+      </p>
     </td>
   </tr>
 </table>
