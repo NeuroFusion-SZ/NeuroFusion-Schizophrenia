@@ -262,8 +262,6 @@ These findings indicate the model was conservative in assigning the SCHZ class �
 | 9 | Threshold Behaviour | `09_day6_threshold_behaviour.png` |
 | 10 | Subject-Level Probability Distribution | `10_day6_subject_level_probability_distribution.png` |
 
-> ⚠️ Figures 8–10 are referenced in the diagnostic log but were not present in the `Day_6_Report/` folder at time of writing — add them to the repo and they'll render automatically once uploaded.
-
 ---
 
 ## 💾 Saved Evaluation Artifacts
