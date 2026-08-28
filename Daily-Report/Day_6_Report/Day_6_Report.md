@@ -1,18 +1,4 @@
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2323E8&center=true&vCenter=true&width=700&lines=NeuroFusion-SZ+v2;Pipeline+Reconstruction;Day+6+%E2%80%94+Validation+%26+Prediction+Diagnostics" alt="Typing SVG" />
-
-<br>
-
-<img src="https://img.shields.io/badge/status-active-2ECC71?style=for-the-badge&labelColor=1a1a1a" alt="status" />
-<img src="https://img.shields.io/badge/stage-prediction%20behaviour%20investigation-F4A66E?style=for-the-badge&labelColor=1a1a1a" alt="stage" />
-<img src="https://img.shields.io/badge/day-6-2323E8?style=for-the-badge&labelColor=1a1a1a" alt="day" />
-
-</div>
-
-<br>
-
-<div align="center">
+<div align="center"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=2323E8&center=true&vCenter=true&width=800&lines=NeuroFusion-SZ+v2;Pipeline+Reconstruction;%E2%80%A2+Day+6+%E2%80%94+Validation+%26+Prediction+Diagnostics" alt="Typing SVG" /> <br> <img src="https://img.shields.io/badge/status-active-2ECC71?style=for-the-badge&labelColor=1a1a1a" alt="status" /> <img src="https://img.shields.io/badge/stage-prediction%20behaviour%20investigation-F4A66E?style=for-the-badge&labelColor=1a1a1a" alt="stage" /> <img src="https://img.shields.io/badge/day-6-2323E8?style=for-the-badge&labelColor=1a1a1a" alt="day" /> </div> <br> <div align="center">
 
 ## 🧠 NeuroFusion-SZ v2 — Day 6
 
