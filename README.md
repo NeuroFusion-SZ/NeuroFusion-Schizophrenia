@@ -162,15 +162,15 @@
       <table width="100%">
         <tr>
           <td width="50%" align="center" style="padding: 8px;">
-            <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control — sub-10159</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/02_control_sub-10159_mri_overview.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/02_control_sub-10159_mri_overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
+            <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control</p>
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Control_MRI_Overview.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Control_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Control MRI Overview">
             </a>
           </td>
           <td width="50%" align="center" style="padding: 8px;">
-            <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia — sub-50004</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/02_schz_sub-50004_mri_overview.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/02_schz_sub-50004_mri_overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
+            <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia</p>
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Schizophrenia_MRI_Overview.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Schizophrenia_MRI_Overview.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Schizophrenia MRI Overview">
             </a>
           </td>
         </tr>
@@ -181,8 +181,8 @@
       <table width="100%">
         <tr>
           <td align="center" style="padding: 8px;">
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/03_pilot_slice_occupancy.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/03_pilot_slice_occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Pilot_Slice_Occupancy.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Pilot_Slice_Occupancy.png" width="80%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Pilot Slice Occupancy">
             </a>
           </td>
         </tr>
@@ -194,14 +194,14 @@
         <tr>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #3fb950; margin: 0 0 8px 0; font-weight: 600;">🟢 Control Group</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/04_control_representative_slices.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/04_control_representative_slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Representative_Control_Slices.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Representative_Control_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Control Slices">
             </a>
           </td>
           <td width="50%" align="center" style="padding: 8px;">
             <p style="color: #f85149; margin: 0 0 8px 0; font-weight: 600;">🔴 Schizophrenia Group</p>
-            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/results/05_schz_representative_slices.png" target="_blank">
-              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/results/05_schz_representative_slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
+            <a href="https://github.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/blob/main/Representative_Schizophrenia_Slices.png" target="_blank">
+              <img src="https://raw.githubusercontent.com/DataGuy-Eterniti/NeuroFusion-Schizophrenia/main/Representative_Schizophrenia_Slices.png" width="95%" style="border-radius: 8px; border: 1px solid #30363d;" alt="Representative Schizophrenia Slices">
             </a>
           </td>
         </tr>
@@ -252,6 +252,13 @@ NeuroFusion-Schizophrenia/
 ├── <span style="color: #7dd3fc;">📄 README.md</span>                    <span style="color: #8b949e;">← You are here</span>
 ├── <span style="color: #7dd3fc;">📄 LICENSE</span>
 ├── <span style="color: #7dd3fc;">📄 requirements.txt</span>
+├── <span style="color: #7dd3fc;">📄 .gitignore</span>
+│
+├── <span style="color: #f0883e;">🖼️ Control_MRI_Overview.png</span>
+├── <span style="color: #f0883e;">🖼️ Schizophrenia_MRI_Overview.png</span>
+├── <span style="color: #f0883e;">🖼️ Pilot_Slice_Occupancy.png</span>
+├── <span style="color: #f0883e;">🖼️ Representative_Control_Slices.png</span>
+├── <span style="color: #f0883e;">🖼️ Representative_Schizophrenia_Slices.png</span>
 │
 ├── <span style="color: #3fb950;">📂 notebooks/</span>
 │   └── <span style="color: #c9d1d9;">NeuroFusion-SZ.ipynb</span>        <span style="color: #8b949e;">← Main Kaggle notebook</span>
@@ -260,14 +267,12 @@ NeuroFusion-Schizophrenia/
 │   ├── <span style="color: #c9d1d9;">data/</span>                         <span style="color: #8b949e;">← Data loaders & validators</span>
 │   ├── <span style="color: #c9d1d9;">preprocessing/</span>                <span style="color: #8b949e;">← N4, skull-strip, normalize</span>
 │   ├── <span style="color: #c9d1d9;">models/</span>                       <span style="color: #8b949e;">← 3D-CNN architecture</span>
+│   ├── <span style="color: #c9d1d9;">metrics.py</span>
 │   └── <span style="color: #c9d1d9;">evaluation/</span>                   <span style="color: #8b949e;">← Metrics, Grad-CAM, plots</span>
 │
 ├── <span style="color: #3fb950;">📂 results/</span>                       <span style="color: #8b949e;">← Publication-ready figures</span>
-│   ├── 02_control_sub-10159_mri_overview.png
-│   ├── 02_schz_sub-50004_mri_overview.png
-│   ├── 03_pilot_slice_occupancy.png
-│   ├── 04_control_representative_slices.png
-│   └── 05_schz_representative_slices.png
+│
+├── <span style="color: #3fb950;">📂 Daily-Report/</span>                  <span style="color: #8b949e;">← Day-by-day progress reports</span>
 │
 ├── <span style="color: #3fb950;">📂 docs/</span>
 │   ├── <span style="color: #c9d1d9;">DAILY_PROGRESS.md</span>             <span style="color: #8b949e;">← Research log</span>
@@ -275,12 +280,10 @@ NeuroFusion-Schizophrenia/
 │
 ├── <span style="color: #3fb950;">📂 configs/</span>                       <span style="color: #8b949e;">← YAML training configs</span>
 │
-├── <span style="color: #3fb950;">📂 assets/</span>                        <span style="color: #8b949e;">← HTML dashboard assets</span>
+├── <span style="color: #3fb950;">📂 Assets/</span>                        <span style="color: #8b949e;">← HTML dashboard assets</span>
 │
 ├── <span style="color: #f0883e;">🌐 index.html</span>                     <span style="color: #8b949e;">← Interactive visual</span>
-├── <span style="color: #f0883e;">🌐 style.css</span>
-├── <span style="color: #f0883e;">🌐 app.js</span>
-└── <span style="color: #f0883e;">🌐 data.json</span>
+└── <span style="color: #f0883e;">🌐 app.js</span>
 </pre>
     </td>
   </tr>
