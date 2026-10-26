@@ -1,1 +1,33 @@
+# NeuroFusion-SZ v2 — Day 7 experiment configuration
+# Identical to the Day 6 reconstruction except for one change: class weighting.
 
+experiment: day7_pos_weight
+dataset: elijahjunior/neurofusion-sz-v2
+data:
+  manifest: data/metadata/v2_slice_manifest.csv
+  slices: data/processed/slices/all
+  image_size: [224, 224]
+  intensity_range: [0.0, 1.0]   # already normalised; never divide by 255
+split:
+  level: subject
+  seed: 42
+  subjects: {train: 122, val: 26, test: 27}
+  slices: {train: 31232, val: 6656, test: 6912}
+model:
+  architecture: NeuroFusionCNN   # plain 4-block 2D CNN, not residual
+  parameters: 249281
+training:
+  epochs: 5
+  batch_size: 64
+  num_workers: 2
+  optimizer: AdamW
+  lr: 1.0e-4
+  weight_decay: 1.0e-4
+  max_grad_norm: 5.0
+  loss: BCEWithLogitsLoss
+  pos_weight: train_negatives / train_positives   # changed vs Day 6 (Day 6: none)
+  checkpoint_selection: lowest validation loss   # Day 6 evaluated the final epoch
+evaluation:
+  default_threshold: 0.5
+  tuned_threshold: Youden J on validation slices (test split never used)
+  subject_aggregation: mean slice probability
