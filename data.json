@@ -5,24 +5,24 @@
   "predictions": [],
   "subjects": {
     "total": 175,
-    "control": 87,
-    "schizophrenia": 88
+    "control": 125,
+    "schizophrenia": 50
   },
   "slices": {
-    "total": 23800,
-    "per_subject_avg": 136
+    "total": 44800,
+    "per_subject_avg": 256
   },
   "preprocessing": {
-    "bias_correction": "N4 (ANTs)",
-    "skull_strip": "HD-BET",
-    "resampling": "1mm isotropic",
-    "normalization": "Z-score",
+    "bias_correction": "none",
+    "skull_strip": "none",
+    "resampling": "none (2D resize to 224x224)",
+    "normalization": "per-volume min-max to 0-1",
     "slice_orientation": "axial"
   },
   "model": {
-    "status": "not_trained",
-    "architecture": "3D-CNN (pending)",
-    "input_shape": [176, 208, 176, 1],
+    "status": "validation experiments in progress",
+    "architecture": "2D CNN on axial slices",
+    "input_shape": [1, 224, 224],
     "classes": ["Control", "Schizophrenia"]
   }
 }

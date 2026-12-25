@@ -112,4 +112,4 @@ Diagnose the epoch-to-epoch instability before tuning anything else. Candidate c
 
 ---
 
-*Environment: Tesla T4, PyTorch 2.11.0+cu128. Artifacts: `day7_metrics.json`, `day7_training_history.csv`, `day7_threshold_sweep.csv`, `day7_subject_level_predictions.csv`.*
+*Environment: Tesla T4, PyTorch 2.11.0+cu128. Artifacts: `day7_metrics.json`, `day7_training_history.csv`, `day7_threshold_sweep.csv`. Participant-level predictions are kept private.*

@@ -49,7 +49,7 @@
         <strong>NeuroFusion-SZ</strong> is a reproducible deep-learning research project aimed at classifying 
         <strong>schizophrenia (SZ)</strong> from structural MRI scans. Built on the 
         <a href="https://openneuro.org/datasets/ds000030" style="color: #7dd3fc;">OpenNeuro ds000030</a> 
-        dataset, the project combines neuroimaging preprocessing, 3D-CNN architecture design, and an 
+        dataset, the project combines neuroimaging preprocessing, 2D-CNN slice classification, and an 
         interactive HTML visualization dashboard to explore model predictions and saliency maps.
       </p>
     </td>
@@ -99,11 +99,11 @@
         </tr>
         <tr>
           <td style="color: #8b949e; padding-right: 20px;"><strong>Slices Generated</strong></td>
-          <td style="color: #c9d1d9;">~23,800 axial slices</td>
+          <td style="color: #c9d1d9;">44,800 axial slices (v2 dataset)</td>
         </tr>
         <tr>
           <td style="color: #8b949e; padding-right: 20px;"><strong>Kaggle Backup</strong></td>
-          <td style="color: #c9d1d9;"><a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-project" style="color: #7dd3fc;">elijahjunior/neurofusion-sz-project</a></td>
+          <td style="color: #c9d1d9;"><a href="https://www.kaggle.com/datasets/elijahjunior/neurofusion-sz-v2" style="color: #7dd3fc;">elijahjunior/neurofusion-sz-v2</a></td>
         </tr>
       </table>
       <br>
@@ -125,21 +125,21 @@
             <td width="50%" valign="top" style="padding-right: 16px;">
               <h4 style="color: #7dd3fc; margin: 0 0 8px 0;">🧹 Preprocessing</h4>
               <ul style="margin: 0; padding-left: 20px;">
-                <li>N4 bias-field correction</li>
-                <li>Skull-stripping (BET / HD-BET)</li>
-                <li>Resampling to 1 mm isotropic</li>
-                <li>Intensity normalization (Z-score)</li>
-                <li>Axial slice extraction</li>
+                <li>Canonical anatomical orientation</li>
+                <li>Per-volume min-max intensity scaling to 0–1</li>
+                <li>Axial slice extraction (256 slices per participant)</li>
+                <li>2D resize of each slice to 224 × 224</li>
+                <li>Not applied: bias-field correction, skull stripping, physical-voxel resampling</li>
               </ul>
             </td>
             <td width="50%" valign="top" style="padding-left: 16px; border-left: 1px solid #30363d;">
               <h4 style="color: #7dd3fc; margin: 0 0 8px 0;">🤖 Model Architecture</h4>
               <ul style="margin: 0; padding-left: 20px;">
-                <li>3D Convolutional Neural Network (3D-CNN)</li>
-                <li>Residual blocks + BatchNorm</li>
+                <li>2D CNN on axial slices, four convolutional blocks (249,281 parameters)</li>
+                <li>Batch normalization, no residual connections</li>
                 <li>Global Average Pooling</li>
                 <li>Dropout regularization</li>
-                <li>Binary cross-entropy loss</li>
+                <li>Class-weighted binary cross-entropy loss</li>
               </ul>
             </td>
           </tr>
@@ -256,8 +256,8 @@ NeuroFusion-Schizophrenia/
 │
 ├── <span style="color: #3fb950;">📂 src/</span>
 │   ├── <span style="color: #c9d1d9;">data/</span>                         <span style="color: #8b949e;">← Data loaders & validators</span>
-│   ├── <span style="color: #c9d1d9;">preprocessing/</span>                <span style="color: #8b949e;">← N4, skull-strip, normalize</span>
-│   ├── <span style="color: #c9d1d9;">models/</span>                       <span style="color: #8b949e;">← 3D-CNN architecture</span>
+│   ├── <span style="color: #c9d1d9;">preprocessing/</span>                <span style="color: #8b949e;">← Placeholder (preprocessing ran on Kaggle)</span>
+│   ├── <span style="color: #c9d1d9;">models/</span>                       <span style="color: #8b949e;">← 2D-CNN architecture</span>
 │   ├── <span style="color: #c9d1d9;">metrics.py</span>
 │   └── <span style="color: #c9d1d9;">evaluation/</span>                   <span style="color: #8b949e;">← Metrics, Grad-CAM, plots</span>
 │
@@ -299,7 +299,7 @@ NeuroFusion-Schizophrenia/
           </td>
           <td width="33%" align="center" bgcolor="#0d1117" style="padding: 16px; border-radius: 8px; border: 1px solid #30363d;">
             <p style="color: #8b949e; margin: 0; font-size: 12px;">SLICES</p>
-            <p style="color: #f0883e; margin: 4px 0 0 0; font-size: 28px; font-weight: 700;">23.8K</p>
+            <p style="color: #f0883e; margin: 4px 0 0 0; font-size: 28px; font-weight: 700;">44.8K</p>
           </td>
         </tr>
       </table>
@@ -309,11 +309,11 @@ NeuroFusion-Schizophrenia/
       </p>
       <ul style="color: #c9d1d9; line-height: 1.8; margin: 8px 0 0 0;">
         <li>✅ Dataset downloaded and validated from OpenNeuro ds000030</li>
-        <li>✅ Preprocessing pipeline established (N4, skull-stripping, normalization)</li>
+        <li>✅ Preprocessing pipeline established (orientation, intensity normalization, slice resizing)</li>
         <li>✅ Axial slice extraction completed (~23,800 slices)</li>
         <li>✅ Pilot visualizations generated for quality control</li>
         <li>✅ Interactive HTML dashboard scaffolded</li>
-        <li>⏳ 3D-CNN model training — pending</li>
+        <li>✅ 2D-CNN training started on Day 4 (see <code>Daily-Report/</code>)</li>
       </ul>
     </td>
   </tr>
@@ -327,7 +327,7 @@ NeuroFusion-Schizophrenia/
     <td bgcolor="#161b22" style="padding: 24px; border-radius: 12px; border: 1px solid #30363d;">
       <h2 style="color: #58a6ff; margin: 0 0 16px 0;">🔮 Future Work</h2>
       <ul style="color: #c9d1d9; line-height: 1.8; margin: 0;">
-        <li>🧠 <strong>Model Training</strong> — Train 3D-CNN with cross-validation</li>
+        <li>🧠 <strong>Model Training</strong> — Evaluate with cross-validation</li>
         <li>📉 <strong>Class Imbalance</strong> — Implement weighted loss / oversampling strategies</li>
         <li>🔍 <strong>Interpretability</strong> — Integrate Grad-CAM and attention maps</li>
         <li>📊 <strong>Benchmarking</strong> — Compare against VoxCNN, ResNet3D, and ViT variants</li>

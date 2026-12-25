@@ -33,8 +33,8 @@
 | Total slices                | **44,800**                              |
 | CNN parameters              | **249,281**                             |
 | Best val loss (Epoch 4)     | **0.4707**                              |
-| Best val accuracy (Epoch 4) | **78.06%**                              |
-| Validation ROC-AUC          | **0.8030**                              |
+| Best val accuracy, slices (Epoch 4) | **78.06%**                              |
+| Validation ROC-AUC, slices  | **0.8030**                              |
 | GPU                          | **NVIDIA Tesla T4**                     |
 | Current status               | **Prediction behaviour investigation**  |
 
@@ -62,9 +62,13 @@
 
 ![Validation Confusion Matrix](05_day6_validation_confusion_matrix.png)
 
+*Slice level: 6,656 validation slices.*
+
 ### 🎯 Validation ROC Curve
 
 ![Validation ROC Curve](06_day6_validation_roc_curve.png)
+
+*Slice level: 6,656 validation slices.*
 
 ### 📉 Validation Probability Distribution
 
@@ -157,7 +161,7 @@ Forward pass, loss computation, and backpropagation all passed sanity checks.
 
 ---
 
-## 📈 Five-Epoch Reproduction
+## 📈 Five-Epoch Reproduction (slice-level accuracy)
 
 | Epoch | Train Loss | Val Loss | Train Acc. | Val Acc. |
 | ----: | ---------: | -------: | ----------: | -------: |
@@ -193,7 +197,9 @@ This is an important result: it shows the Day 5 behaviour should not be treated 
 
 ---
 
-## 🎯 Validation Performance
+## 🎯 Validation Performance (slice level)
+
+> **Evaluation level: slices.** These figures describe 6,656 validation slices from 26 participants (epoch 5, threshold 0.50). They are not participant-level or test-set results.
 
 | Metric      |    Result |
 | ----------- | --------: |
@@ -301,7 +307,7 @@ These findings indicate the model was conservative in assigning the SCHZ class �
 
 ## 🧠 Key Scientific Finding
 
-Day 6 demonstrated the reconstructed pipeline was operational and reproducible from the persistent dataset. The model achieved **ROC-AUC = 0.8030**, but its default threshold produced **Sensitivity = 15.68%** and **Specificity = 99.53%** — revealing an important prediction-behaviour issue that requires further investigation before final model selection.
+Day 6 demonstrated the reconstructed pipeline was operational and reproducible from the persistent dataset. At slice level on the validation set, the model achieved **ROC-AUC = 0.8030**, but its default threshold produced **Sensitivity = 15.68%** and **Specificity = 99.53%** — revealing an important prediction-behaviour issue that requires further investigation before final model selection.
 
 ---
 

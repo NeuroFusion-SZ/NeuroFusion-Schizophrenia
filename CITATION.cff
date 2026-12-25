@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: "NeuroFusion-SZ: Structural MRI Deep Learning Classification of Schizophrenia"
+type: software
+authors:
+  - family-names: Adeniji
+    given-names: Elijah Adetomiwa
+repository-code: https://github.com/NeuroFusion-SZ/NeuroFusion-Schizophrenia
+license: MIT

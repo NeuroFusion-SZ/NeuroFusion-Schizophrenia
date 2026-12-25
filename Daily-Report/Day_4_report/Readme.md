@@ -148,7 +148,7 @@ Patience:               1
 Minimum LR:             1e-6
 ```
 
-### Best Validation Result (Epoch 2)
+### Best Validation Result (Epoch 2, slice level: 3,536 validation slices)
 
 | Metric             |    Result |
 | ------------------ | --------: |

@@ -90,6 +90,8 @@ Persistent Kaggle Dataset
 
 ## Dataset Figures
 
+> This page and these figures describe the first dataset version (23,800 slices, indices 20–155). Later experiments use v2 (44,800 slices, all 256 per participant). "Spatial Standardization" in the pipeline figure does not mean registration, bias-field correction, skull stripping or physical-voxel resampling. See [data provenance](../research/DATA_PROVENANCE.md).
+
 | | |
 |---|---|
 | ![Subject cohort distribution](results/figures/06_subject_cohort_distribution.png) | ![Slice class distribution](results/figures/07_slice_class_distribution.png) |

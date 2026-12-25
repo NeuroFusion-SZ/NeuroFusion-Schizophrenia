@@ -19,8 +19,8 @@ torchvision>=0.15.0
 # ─── Neuroimaging ───
 nibabel>=5.1.0
 nilearn>=0.10.0
-antspyx>=0.4.0          # N4 bias correction
-# hd-bet                # Skull stripping (install separately)
+# antspyx               # Not used: no bias-field correction is applied
+# hd-bet                # Not used: no skull stripping is applied
 
 # ─── Jupyter / Development ───
 jupyter>=1.0.0

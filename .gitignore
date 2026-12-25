@@ -61,3 +61,21 @@ ENV/
 
 # Kaggle
 kaggle.json
+
+# Local experiment evidence: predictions, checkpoints, logs and launch receipts
+# (approved aggregates are published through scripts/sync_results.py)
+Daily-Report/**/kaggle_output_*/
+Daily-Report/**/kaggle_launch.json
+Daily-Report/**/launch_provenance.json
+**/*_validation_predictions.csv
+**/*_test_predictions.csv
+.pytest_cache/
+# Contain participant identifiers transcribed from the Day 7 predictions
+Daily-Report/Day_8_Report/**/audit_day7.py
+Daily-Report/Day_8_Report/**/test_day8_cpu.py
+
+# Participant-level data stays local
+private/
+*subject_level_predictions*.csv
+*participant_level_predictions*.csv
+*predictions*.csv

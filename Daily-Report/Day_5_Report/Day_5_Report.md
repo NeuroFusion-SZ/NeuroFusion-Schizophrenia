@@ -49,7 +49,7 @@
 | Batch size                  | **64**                                  |
 | Epochs run                  | **5**                                   |
 | Best val loss (Epoch 1)     | **0.4298**                              |
-| Best val accuracy (Epoch 4) | **81.73%**                              |
+| Best val accuracy, slices (Epoch 4) | **81.73%**                              |
 | GPU                          | **NVIDIA Tesla T4**                     |
 | Current status               | **Overfitting diagnostics in progress** |
 
